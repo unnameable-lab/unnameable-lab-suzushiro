@@ -24,5 +24,6 @@
 
 - 単一の HTML（Canvas 2D）。ライブラリなし。
 - 絵は画像生成（Nano Banana）、影・障子・光・粒はすべてコードで描いている。
+- 曲は Suno で作成。
 
 Unnameable Lab
