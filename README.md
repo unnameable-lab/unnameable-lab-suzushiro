@@ -27,3 +27,5 @@
 - 曲は Suno で作成。
 
 Unnameable Lab
+
+文字は Yuji Boku（Kinuta Font Factory、SIL Open Font License 1.1）を、使う字だけに絞って埋め込んでいます。
